@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankur Kumar Singh | Portfolio</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header id="header">
+        <nav class="container">
+            <a href="#home" class="logo">Ankur<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#strengths">Strengths</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home">
+            <div class="container home-content">
+                <div class="home-text reveal-left">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name">Ankur Kumar Singh</h1>
+                    <h2 class="title">B.Tech CSE Student | Aspiring Full Stack Developer</h2>
+                    <div class="typing-container">
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#strengths" class="btn btn-primary">My Strengths</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="home-image reveal-right">
+                    <div class="image-wrapper">
+                        <img src="#"
+                            alt="Ankur Kumar Singh" id="profile-img">
+                        <div class="glow-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title reveal-up">About <span>Me</span></h2>
+                <div class="about-content reveal-up">
+                    <div class="about-text card">
+                        <p>Hi! I'm Ankur, a motivated first-year B.Tech Computer Science student. As a beginner in
+                            software development, I am incredibly eager to learn, grow, and build real-world projects.
+                        </p>
+                        <p>My journey in coding has just begun, and I am passionate about exploring new technologies and
+                            solving problems. I enjoy the challenge of learning how things work under the hood and
+                            aiming towards becoming a Full Stack Developer.</p>
+                        <div class="hobbies">
+                            <h3>Hobbies & Interests</h3>
+                            <ul>
+                                <li><i class="fas fa-laptop-code"></i> Tech Exploration</li>
+                                <li><i class="fas fa-puzzle-piece"></i> Problem Solving</li>
+                                <li><i class="fas fa-book-open"></i> Continuous Learning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title reveal-up">My <span>Education</span></h2>
+                <div class="timeline reveal-up">
+                    <div class="timeline-item card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>B.Tech in Computer Science (1st Year)</h3>
+                            <h4>Lovely Professional University</h4>
+                            <p class="timeline-date">Currently enrolled (2nd Semester)</p>
+                            <p>Focusing on foundational computer science concepts, programming fundamentals, and
+                                problem-solving techniques.</p>
+                        </div>
+                    </div>
+                    <!-- Can add more education timeline items here later -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal-up">My <span>Skills</span></h2>
+                <div class="skills-grid reveal-up">
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon" style="color: #e34f26;"></i>
+                        <h3>HTML</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                        <span class="skill-level">Beginner</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt skill-icon" style="color: #1572b6;"></i>
+                        <h3>CSS</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 70%;"></div>
+                        </div>
+                        <span class="skill-level">Beginner</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js skill-icon" style="color: #f7df1e;"></i>
+                        <h3>JavaScript</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 50%;"></div>
+                        </div>
+                        <span class="skill-level">Basic</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-code skill-icon" style="color: #00599c;"></i>
+                        <h3>C</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 60%;"></div>
+                        </div>
+                        <span class="skill-level">Basic</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-python skill-icon" style="color: #3776ab;"></i>
+                        <h3>Python</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 55%;"></div>
+                        </div>
+                        <span class="skill-level">Basic</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates section">
+            <div class="container">
+                <h2 class="section-title reveal-up">My <span>Certificates</span></h2>
+                <div class="grid-2 reveal-up">
+                    <div class="cert-card card">
+                        <div class="cert-img-wrapper">
+                            <img src="images/6cb04264-2b8a-41a8-8162-3f0c2fdedf8d_page-0001.jpg"
+                                alt="Certificate 1">
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to Artificial Intelligence</h3>
+                            <p>Springboard</p>
+                        </div>
+                    </div>
+                    <div class="cert-card card">
+                        <div class="cert-img-wrapper">
+                            <img src="images/CertificateOfCompletion_Time Management Tips_page-0001.jpg"
+                                alt="Certificate 2">
+                        </div>
+                        <div class="cert-info">
+                            <h3>Time Management Tips</h3>
+                            <p>LinkedIn</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strengths Section -->
+        <section id="strengths" class="strengths section">
+            <div class="container">
+                <h2 class="section-title reveal-up">My <span>Strengths</span></h2>
+                <div class="grid-2 reveal-up">
+                    <div class="skill-card card">
+                        <i class="fas fa-fire skill-icon" style="color: var(--accent-primary);"></i>
+                        <h3>Motivated</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Highly driven to learn and succeed in my goals.</p>
+                    </div>
+                    <div class="skill-card card">
+                        <i class="fas fa-users skill-icon" style="color: var(--accent-secondary);"></i>
+                        <h3>Team Work</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Collaborative and supportive in team environments.</p>
+                    </div>
+                    <div class="skill-card card">
+                        <i class="fas fa-crown skill-icon" style="color: var(--accent-primary);"></i>
+                        <h3>Leadership</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Capable of taking initiative and guiding others.</p>
+                    </div>
+                    <div class="skill-card card">
+                        <i class="fas fa-clock skill-icon" style="color: var(--accent-secondary);"></i>
+                        <h3>Time Management</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Efficient at organizing tasks and meeting deadlines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section id="goals" class="goals section">
+            <div class="container">
+                <h2 class="section-title reveal-up">My <span>Goals</span></h2>
+                <div class="grid-2 reveal-up">
+                    <div class="goal-card card">
+                        <div class="goal-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Short-Term Goals</h3>
+                        <ul>
+                            <li>Master core web technologies (HTML, CSS, JS).</li>
+                            <li>Build responsive and interactive projects.</li>
+                            <li>Improve problem-solving skills in C & Python.</li>
+                        </ul>
+                    </div>
+                    <div class="goal-card card">
+                        <div class="goal-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3>Long-Term Goals</h3>
+                        <ul>
+                            <li>Become a proficient Full Stack Developer.</li>
+                            <li>Secure a rewarding internship to gain industry experience.</li>
+                            <li>Contribute to open-source projects and build real-world applications.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title reveal-up">Get In <span>Touch</span></h2>
+                <div class="contact-content reveal-up">
+                    <div class="contact-info card">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly chat!</p>
+                        <div class="contact-links">
+                            <a href="mailto:ankurkumarssm29@gmail.com" class="contact-item">
+                                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                                <span>ankurkumarssm29@gmail.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ankurkumar3775" class="contact-item">
+                                <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                            <a href="https://github.com/ankurkumarssm29-ship-it" class="contact-item">
+                                <div class="icon-box"><i class="fab fa-github"></i></div>
+                                <span>GitHub Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form card">
+                        <form id="form">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Ankur Kumar Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
